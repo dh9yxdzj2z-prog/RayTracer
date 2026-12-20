@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "9F9gAtRCWd8=",
+  "success": true,
+  "projectFilePath": "/home/patryk/P3/W3csharp-basics/RayTracer/RayTracer.App/RayTracer.App.csproj",
+  "expectedPackageFiles": [
+    "/home/patryk/.nuget/packages/microsoft.aspnetcore.app.ref/10.0.12/microsoft.aspnetcore.app.ref.10.0.12.nupkg.sha512"
+  ],
+  "logs": []
+}

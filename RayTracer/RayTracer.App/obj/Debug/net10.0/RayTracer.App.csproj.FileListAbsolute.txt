@@ -1,0 +1,14 @@
+/home/patryk/P3/W3csharp-basics/RayTracer/RayTracer.App/bin/Debug/net10.0/RayTracer.App
+/home/patryk/P3/W3csharp-basics/RayTracer/RayTracer.App/bin/Debug/net10.0/RayTracer.App.deps.json
+/home/patryk/P3/W3csharp-basics/RayTracer/RayTracer.App/bin/Debug/net10.0/RayTracer.App.runtimeconfig.json
+/home/patryk/P3/W3csharp-basics/RayTracer/RayTracer.App/bin/Debug/net10.0/RayTracer.App.dll
+/home/patryk/P3/W3csharp-basics/RayTracer/RayTracer.App/bin/Debug/net10.0/RayTracer.App.pdb
+/home/patryk/P3/W3csharp-basics/RayTracer/RayTracer.App/obj/Debug/net10.0/RayTracer.App.GeneratedMSBuildEditorConfig.editorconfig
+/home/patryk/P3/W3csharp-basics/RayTracer/RayTracer.App/obj/Debug/net10.0/RayTracer.App.AssemblyInfoInputs.cache
+/home/patryk/P3/W3csharp-basics/RayTracer/RayTracer.App/obj/Debug/net10.0/RayTracer.App.AssemblyInfo.cs
+/home/patryk/P3/W3csharp-basics/RayTracer/RayTracer.App/obj/Debug/net10.0/RayTracer.App.csproj.CoreCompileInputs.cache
+/home/patryk/P3/W3csharp-basics/RayTracer/RayTracer.App/obj/Debug/net10.0/RayTracer.App.dll
+/home/patryk/P3/W3csharp-basics/RayTracer/RayTracer.App/obj/Debug/net10.0/refint/RayTracer.App.dll
+/home/patryk/P3/W3csharp-basics/RayTracer/RayTracer.App/obj/Debug/net10.0/RayTracer.App.pdb
+/home/patryk/P3/W3csharp-basics/RayTracer/RayTracer.App/obj/Debug/net10.0/RayTracer.App.genruntimeconfig.cache
+/home/patryk/P3/W3csharp-basics/RayTracer/RayTracer.App/obj/Debug/net10.0/ref/RayTracer.App.dll
